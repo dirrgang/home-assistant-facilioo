@@ -10,6 +10,15 @@ This repository provides a community-maintained Home Assistant custom integratio
 - Keep GitHub Issues and PRs as the live coordination surface. Do not introduce or maintain local worklogs, TODO inventories, or parallel task-status registers. Durable technical and user-facing documentation remains in the repository; commits record change-specific context, not a competing backlog.
 - Link related issues and PRs. Close issues only when their stated acceptance criteria are met; unresolved verification must remain visible. If GitHub is temporarily unavailable, use a clearly temporary handoff and synchronize it when access returns.
 
+### Labels
+
+Set labels when creating an issue and review them whenever it is updated: exactly one `type:`, at least one `area:`, at most one `priority:` and one `size:`. Meanings live in [`.github/labels.yml`](.github/labels.yml), which the `Labels` workflow applies on push to `master` (it never deletes labels); add or rename labels only there, by pull request.
+
+- `needs:owner-input`: assign the maintainer and state the required decision, approval or action at the top of the issue under "Needed from the maintainer".
+- `needs:evidence`: name the missing observation or documentation.
+- `status:blocked`: record the blocker as a GitHub dependency or name the external reason; `status:deferred`: state why. Without `status:` an issue is ready.
+- Remove a label, its section and the assignment as soon as the reason is gone.
+
 ## Official Facilioo API reference
 
 The integration targets the official Facilioo REST API **v2.0**. For changes to
