@@ -2,7 +2,7 @@
 
 [![Release](https://img.shields.io/github/v/release/dirrgang/home-assistant-facilioo)](https://github.com/dirrgang/home-assistant-facilioo/releases/latest)
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](#installation)
-[![Home Assistant 2026.4+](https://img.shields.io/badge/Home%20Assistant-2026.4%2B-41BDF5?logo=homeassistant&logoColor=white)](#requirements)
+[![Home Assistant 2026.9+](https://img.shields.io/badge/Home%20Assistant-2026.9%2B-41BDF5?logo=homeassistant&logoColor=white)](#requirements)
 [![Home Assistant validation](https://github.com/dirrgang/home-assistant-facilioo/actions/workflows/validate.yml/badge.svg?branch=master)](https://github.com/dirrgang/home-assistant-facilioo/actions/workflows/validate.yml)
 
 **Your heating and hot-water consumption from your Facilioo resident account, in the Home
@@ -31,7 +31,7 @@ numbers into Home Assistant, so you can see them next to the rest of your energy
 
 ## Requirements
 
-- **Home Assistant 2026.4.0** or newer.
+- **Home Assistant 2026.9.0** or newer.
 - A **Facilioo resident account** (email address and password) that shows heating or hot-water
   consumption.
 - **No multi-factor authentication (MFA)** on that account. Accounts with MFA can't be set up
@@ -212,7 +212,7 @@ Warmwasser aus deinem Facilioo-Bewohnerkonto ins Energie-Dashboard von Home Assi
 deine Hausverwaltung Kosten bereitstellt, kommen diese mit. Bei der Einrichtung werden auch alle
 vergangenen Monate importiert.
 
-**Voraussetzungen:** Home Assistant ab 2026.4.0 und ein Facilioo-Bewohnerkonto mit E-Mail und
+**Voraussetzungen:** Home Assistant ab 2026.9.0 und ein Facilioo-Bewohnerkonto mit E-Mail und
 Passwort, ohne Mehrfaktor-Authentifizierung. Getestet ist die Integration mit der MÜNCH Immo
 App. Facilioo-Portale anderer Hausverwaltungen können funktionieren, das ist aber noch nicht
 bestätigt. Die Werte sind monatliche Abrechnungsdaten, keine Live-Zählerstände.
