@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.0](https://github.com/dirrgang/home-assistant-facilioo/compare/v0.3.4...v0.4.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* **config-flow:** build schemas with probatio and require HA 2026.9 ([#114](https://github.com/dirrgang/home-assistant-facilioo/issues/114))
+
+### Code Refactoring
+
+* **config-flow:** build schemas with probatio and require HA 2026.9 ([#114](https://github.com/dirrgang/home-assistant-facilioo/issues/114)) ([4141545](https://github.com/dirrgang/home-assistant-facilioo/commit/4141545c6eb6f528fa9be89c24e8df3c18a07385))
+
 ## [0.3.4](https://github.com/dirrgang/home-assistant-facilioo/compare/v0.3.3...v0.3.4) (2026-11-19)
 
 
